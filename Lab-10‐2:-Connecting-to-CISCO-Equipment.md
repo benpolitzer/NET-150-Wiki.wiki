@@ -2,8 +2,12 @@ In this lab, we learned the basic steps to console into a Cisco device as well a
 
 ***
 enable - enters privileged mode in IOS
+
 interface ethernet (port) - allows the user to change values of the designated port
-ip address (IPv4, Subnet) - allows the user to designate an ip and subnet to the port designated with "interface ethernet"
+
+ip address (IPv4, Subnet) - allows the user to designate an ip and subnet to the port designated with 
+"interface ethernet"
+
 ***
 One problem we ran into was in task 4 where we were prompted to use the command "interface fastEthernet" which didn't exist on our router. Instead, we had to just type "interface fastEthernet" to get the desired result.
 ***
