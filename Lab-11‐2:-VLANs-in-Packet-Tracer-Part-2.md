@@ -1,4 +1,9 @@
-A brief (one-sentence) summary describing what you did in the lab.
-Any commands or instructions that you found useful and will need to use again in the future.
-Any problems you ran into during the lab, and what troubleshooting steps you take to fix them.
-Individual labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
+In this lab, we continued configuring VLANs with three switches configured to hold three different networks but this time, we used a router. The router was set up to be the default gateway for packets traversing between the three networks.
+
+***
+
+using the interface command in CLI of a router lets the user specify what port they would like to configure specifically. 
+
+***
+
+I mistakenly named the English VLAN END instead of ENG which messed up the rest of the lab before I realized what I had done. Fixing the name allowed all networks to communicate with each other no problem.
