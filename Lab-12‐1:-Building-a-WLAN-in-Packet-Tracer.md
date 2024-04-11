@@ -20,4 +20,4 @@ The only issue I had during the lab was forgetting that the web server and wired
 * Click New
 * Name the new profile Wireless Access
 * On the next screen, click Advanced Setup. Leave on Infrastructure Mode,
-* > Manually enter the SSID of your network on Wireless Network Name. Click Next
+  * Manually enter the SSID of your network on Wireless Network Name. Click Next
